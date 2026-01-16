@@ -6,7 +6,7 @@
 
 ---
 # 856o
-**Rule: MEA Segment – Shipment Weight**
+[**Rule: MEA Segment – Shipment Weight**]()
 
 **Business Context**
 
