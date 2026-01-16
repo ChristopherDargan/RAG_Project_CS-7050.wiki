@@ -1,5 +1,5 @@
 # Requirements
-* Client 850 v4010 20251026
+* [Client 850 v4010 20251026]
 * Client 810 v4010 20251026
 * Client 856 v4010 20251026
 * Client 855 v4010 20251026
