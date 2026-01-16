@@ -19,7 +19,7 @@ Shipment weight is not available when the ASN is generated. Partner requested a 
 | Trading Partner | XXXX |
 | Partner Codes   | X123, Y123, Z123 |
 | Document Type   | 856 Outbound |
-| Segment         | MEA |
+| Segments         | MEA |
 
 
 ---
@@ -36,14 +36,7 @@ Partner requires a routing qualifier while allowing the actual route code to be 
 | Trading Partner | XXXX |
 | Partner Codes | X123, Y123, Z123 |
 | Document Type | 856 Outbound |
-| Segment | TD5 |
-
-**Implementation**
-
-| Element | Value |
-|---|---|
-| TD5-01 | Hardcoded `2` |
-| TD5-03 | Source routing code |
+| Segments | TD5 |
 
 
 ---
