@@ -6,7 +6,7 @@
 
 ---
 # 856o
-[**Rule: MEA Segment – Shipment Weight**]()
+[**RULE: MEA Segment – Shipment Weight**]()
 
 **Business Context**
 
@@ -23,7 +23,7 @@ Shipment weight is not available when the ASN is generated. Partner requested a 
 
 
 ---
-**Rule: TD5 Segment – Routing**
+[**RULE: TD5 Segment – Routing**]()
 
 **Business Context**
 
