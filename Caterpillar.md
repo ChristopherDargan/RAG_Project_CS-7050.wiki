@@ -5,18 +5,6 @@
 > ## Routing
 
 ---
-# 824i
-
----
-# 850i
-
----
-# 862i
-
----
-# 810o
-
----
 # 856o
 **Rule: MEA Segment – Shipment Weight**
 
@@ -63,5 +51,18 @@ Partner requires a routing qualifier while allowing the actual route code to be 
 | TD5-01 | Hardcoded `2` |
 | TD5-03 | Source routing code |
 
+
 ---
+# 810o
+
+---
+
+# 824i
+
+---
+# 850i
+
+---
+# 862i
+
 
