@@ -14,19 +14,13 @@ Shipment weight is not available when the ASN is generated. Partner requested a 
 
 | Field | Value |
 |---|---|
-| Rule ID | TP-A.856o.MEA |
-| Description | Hardcode MEA segment due to missing shipment weight |
-| Trading Partner | TP-A |
-| Partner Codes | TP-X, TP-P, TP-D |
-| Document Type | 856 Outbound |
-| Segment | MEA |
+| Rule ID         | XXXX-XXXX.856o.MEA |
+| Description     | Hardcode MEA segment due to missing shipment weight |
+| Trading Partner | XXXX |
+| Partner Codes   | X123, Y123, Z123 |
+| Document Type   | 856 Outbound |
+| Segment         | MEA |
 
-**Implementation**
-
-| Element | Value |
-|---|---|
-| MEA Segment | Hardcoded |
-| Weight | `1` |
 
 ---
 **Rule: TD5 Segment – Routing**
@@ -37,10 +31,10 @@ Partner requires a routing qualifier while allowing the actual route code to be 
 
 | Field | Value |
 |---|---|
-| Rule ID | TP-A.856o.TD5 |
+| Rule ID | XXXX-XXXX.856o.TD5 |
 | Description | Populate routing information with mixed static and dynamic values |
-| Trading Partner | TP-A |
-| Partner Codes | TP-X, TP-P, TP-D |
+| Trading Partner | XXXX |
+| Partner Codes | X123, Y123, Z123 |
 | Document Type | 856 Outbound |
 | Segment | TD5 |
 
